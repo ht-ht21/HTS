@@ -1,0 +1,65 @@
+{
+  "banners": [
+    {
+      "title": "Yeni proqram!",
+      "title_tr": "Yeni uygulama!",
+      "title_en": "New app!",
+      "subtitle": "Nümunə Proqram 1 artıq mağazadadır",
+      "subtitle_tr": "Örnek Uygulama 1 artık mağazada",
+      "subtitle_en": "Sample App 1 is now in the store",
+      "imageUrl": "",
+      "appId": "numune1"
+    },
+    {
+      "title": "HesenovTech blog",
+      "subtitle": "Yeniliklər üçün saytımıza keç",
+      "subtitle_tr": "Yenilikler için sitemize geç",
+      "subtitle_en": "Visit our website for news",
+      "imageUrl": "",
+      "url": "https://hesenovtech.blogspot.com"
+    }
+  ],
+  "apps": [
+    {
+      "id": "numune1",
+      "added": "2026-12-20",
+      "popular": true,
+      "name": "Nümunə Proqram 1",
+      "category": "Alətlər",
+      "category_tr": "Araçlar",
+      "category_en": "Tools",
+      "description": "Bu nümunə təsviridir. Öz proqramının qısa təsvirini bura yaz.",
+      "description_tr": "Bu bir örnek açıklamadır. Kendi uygulamanın kısa açıklamasını buraya yaz.",
+      "description_en": "This is a sample description. Write a short description of your app here.",
+      "whatsNew": "- Sürət yaxşılaşdırıldı\n- Kiçik xətalar düzəldildi",
+      "whatsNew_tr": "- Hız iyileştirildi\n- Küçük hatalar düzeltildi",
+      "whatsNew_en": "- Improved speed\n- Fixed minor bugs",
+      "version": "v1.0",
+      "size": "12 MB",
+      "package": "com.numune.proqram1",
+      "versionCode": 1,
+      "iconUrl": "https://raw.githubusercontent.com/GITHUB_ADIN/REPO_ADI/main/icons/numune1.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/GITHUB_ADIN/REPO_ADI/main/screens/numune1_1.png",
+        "https://raw.githubusercontent.com/GITHUB_ADIN/REPO_ADI/main/screens/numune1_2.png"
+      ],
+      "apkUrl": "https://github.com/GITHUB_ADIN/REPO_ADI/releases/download/numune1/numune1.apk"
+    },
+    {
+      "id": "numune2",
+      "added": "2026-11-01",
+      "popular": true,
+      "name": "Nümunə Oyun",
+      "category": "Oyunlar",
+      "category_tr": "Oyunlar",
+      "category_en": "Games",
+      "description": "MediaFire linki də olar: səhifə linki yazsan, Sayt bölməsində açılır.",
+      "version": "v2.3",
+      "size": "48 MB",
+      "package": "com.numune.oyun",
+      "versionCode": 5,
+      "iconUrl": "",
+      "apkUrl": "https://www.mediafire.com/file/NUMUNE/numune2.apk/file"
+    }
+  ]
+}
