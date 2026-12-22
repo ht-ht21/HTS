@@ -21,6 +21,139 @@
       "greeting": "Qurban bayramınız mübarək!",
       "greeting_tr": "Kurban bayramınız kutlu olsun!",
       "greeting_en": "Happy Eid al-Adha!"
-    }
+    },
+    {
+      "id": "yeniil",
+      "start": "2026-12-26",
+      "end": "2026-12-30",
+      "emoji": "🎄",
+      "anim": "twinkle",
+      "effect": "snow",
+      "greeting": "Yeni il bayramınız mübarək!",
+      "greeting_tr": "Yeni yıl bayramınız kutlu olsun!",
+      "greeting_en": "Happy new year!"
+    },
+    {
+      "id": "hemreyliy",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "emoji": "🇦🇿",
+      "anim": "wave",
+      "effect": "confetti",
+      "greeting": "Dünya Azərbaycanlılarının Həmrəyliyi Günü mübarək!",
+      "greeting_tr": "Dünya Azerbaycanlılarının Dayanışma Günü kutlu olsun!",
+      "greeting_en": "Happy World Azerbaijanis Solidarity Day!"
+    },
+    {
+      "id": "yeniil",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "emoji": "🎄",
+      "anim": "twinkle",
+      "effect": "snow",
+      "greeting": "Yeni il bayramınız mübarək!",
+      "greeting_tr": "Yeni yıl bayramınız kutlu olsun!",
+      "greeting_en": "Happy new year!"
+    },
+    {
+      "id": "8mart",
+      "start": "2027-03-08",
+      "end": "2027-03-08",
+      "emoji": "🌷",
+      "anim": "pulse",
+      "effect": "petals",
+      "greeting": "8 Mart Qadınlar Günü mübarək!",
+      "greeting_tr": "8 Mart Kadınlar Günü kutlu olsun!",
+      "greeting_en": "Happy Women's Day!"
+    },
+    {
+      "id": "novruz",
+      "start": "2027-03-18",
+      "end": "2027-03-26",
+      "emoji": "🔥",
+      "anim": "pulse",
+      "effect": "sparks",
+      "greeting": "Novruz bayramınız mübarək!",
+      "greeting_tr": "Nevruz bayramınız kutlu olsun!",
+      "greeting_en": "Happy Nowruz!"
+    },
+    {
+      "id": "ramazan",
+      "start": "2027-03-09",
+      "end": "2027-03-11",
+      "emoji": "🌙",
+      "anim": "swing",
+      "effect": "sparks",
+      "greeting": "Ramazan bayramınız mübarək!",
+      "greeting_tr": "Ramazan bayramınız kutlu olsun!",
+      "greeting_en": "Happy Eid al-Fitr!",
+      "note": "TƏXMİNİ TARİX - rəsmi tarixə görə yoxla və düzəlt"
+    },
+    {
+      "id": "9may",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "emoji": "🇦🇿",
+      "anim": "wave",
+      "effect": "confetti",
+      "greeting": "Qələbə Günü mübarək!",
+      "greeting_tr": "Zafer Günü kutlu olsun!",
+      "greeting_en": "Happy Victory Day!"
+    },
+    {
+      "id": "28may",
+      "start": "2027-05-27",
+      "end": "2027-05-28",
+      "emoji": "🇦🇿",
+      "anim": "wave",
+      "effect": "confetti",
+      "greeting": "Müstəqillik Günü mübarək!",
+      "greeting_tr": "Bağımsızlık Günü kutlu olsun!",
+      "greeting_en": "Happy Independence Day!"
+    },
+    {
+      "id": "15jun",
+      "start": "2027-06-15",
+      "end": "2027-06-15",
+      "emoji": "🇦🇿",
+      "anim": "wave",
+      "effect": "confetti",
+      "greeting": "Milli Qurtuluş Günü mübarək!",
+      "greeting_tr": "Ulusal Kurtuluş Günü kutlu olsun!",
+      "greeting_en": "Happy National Salvation Day!"
+    },
+    {
+      "id": "26jun",
+      "start": "2027-06-26",
+      "end": "2027-06-26",
+      "emoji": "🇦🇿",
+      "anim": "wave",
+      "effect": "confetti",
+      "greeting": "Silahlı Qüvvələr Günü mübarək!",
+      "greeting_tr": "Silahlı Kuvvetler Günü kutlu olsun!",
+      "greeting_en": "Happy Armed Forces Day!"
+    },
+    {
+     "id": "8nov",
+     "start": "2027-11-08",
+     "end": "2027-11-08",
+     "emoji": "🇦🇿",
+     "anim": "wave",
+     "effect": "confetti",
+     "greeting": "Zəfər Günü mübarək!",
+     "greeting_tr": "Zafer Günü kutlu olsun!",
+     "greeting_en": "Happy Victory Day!"
+   },
+   {
+     "id": "9nov",
+     "start": "2027-11-09",
+     "end": "2027-11-09",
+     "emoji": "🇦🇿",
+     "anim": "wave",
+     "effect": "confetti",
+     "greeting": "Dövlət Bayrağı Günü mübarək!",
+     "greeting_tr": "Devlet Bayrağı Günü kutlu olsun!",
+     "greeting_en": "Happy State Flag Day!"
+   }
   ]
 }
