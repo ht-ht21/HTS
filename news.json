@@ -1,0 +1,28 @@
+{
+  "news": [
+    {
+      "id": "n2",
+      "date": "2026-12-21",
+      "title": "Yeni versiya buraxıldı",
+      "title_tr": "Yeni sürüm yayınlandı",
+      "title_en": "New version released",
+      "text": "HT Store-un yeni versiyası mövcuddur. Mağazada yeni proqramlar əlavə olundu.",
+      "text_tr": "HT Store'un yeni sürümü mevcut. Mağazaya yeni uygulamalar eklendi.",
+      "text_en": "A new version of HT Store is available. New apps were added to the store.",
+      "imageUrl": "",
+      "url": ""
+    },
+    {
+      "id": "n1",
+      "date": "2026-12-15",
+      "title": "Xoş gəlmisiniz!",
+      "title_tr": "Hoş geldiniz!",
+      "title_en": "Welcome!",
+      "text": "Yeniliklər və elanlar bu bölmədə görünəcək. Ətraflı məlumat üçün saytımıza keçin.",
+      "text_tr": "Yenilikler ve duyurular bu bölümde görünecek. Daha fazla bilgi için sitemize geçin.",
+      "text_en": "News and announcements will appear in this section. Visit our website for more info.",
+      "imageUrl": "",
+      "url": "https://hesenovtech.blogspot.com"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "holidays": [
+    {
+      "id": "ramazan",
+      "start": "2027-03-09",
+      "end": "2027-03-12",
+      "emoji": "🌙",
+      "anim": "swing",
+      "effect": "sparks",
+      "greeting": "Ramazan bayramınız mübarək!",
+      "greeting_tr": "Ramazan bayramınız kutlu olsun!",
+      "greeting_en": "Happy Eid al-Fitr!"
+    },
+    {
+      "id": "qurban",
+      "start": "2027-05-16",
+      "end": "2027-05-19",
+      "emoji": "🐑",
+      "anim": "pulse",
+      "effect": "confetti",
+      "greeting": "Qurban bayramınız mübarək!",
+      "greeting_tr": "Kurban bayramınız kutlu olsun!",
+      "greeting_en": "Happy Eid al-Adha!"
+    }
+  ]
+}
