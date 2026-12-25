@@ -4,9 +4,9 @@
       "title": "Yeni proqram!",
       "title_tr": "Yeni uygulama!",
       "title_en": "New app!",
-      "subtitle": "Nümunə Proqram 1 artıq mağazadadır",
-      "subtitle_tr": "Örnek Uygulama 1 artık mağazada",
-      "subtitle_en": "Sample App 1 is now in the store",
+      "subtitle": "Yeni proqram artıq mağazadadır",
+      "subtitle_tr": "Yeni uygulama artık mağazada",
+      "subtitle_en": "New app is now in the store",
       "imageUrl": "",
       "appId": "numune1"
     },
@@ -37,7 +37,7 @@
       "version": "v31.0",
       "size": "223 MB",
       "package": "com.universe.messenger",
-      "versionCode": 2147483648,
+      "versionCode": 1,
       "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/1.png",
       "screenshots": [
         "https://raw.githubusercontent.com/GITHUB_ADIN/REPO_ADI/main/screens/numune1_1.png",
