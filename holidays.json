@@ -2,25 +2,27 @@
   "holidays": [
     {
       "id": "ramazan",
-      "start": "2027-03-09",
-      "end": "2027-03-12",
+      "start": "2028-03-12",
+      "end": "2028-03-20",
       "emoji": "🌙",
       "anim": "swing",
       "effect": "sparks",
       "greeting": "Ramazan bayramınız mübarək!",
       "greeting_tr": "Ramazan bayramınız kutlu olsun!",
       "greeting_en": "Happy Eid al-Fitr!"
+      "greeting_ru": "С праздником Ураза-байрам!"
     },
     {
       "id": "qurban",
-      "start": "2027-05-16",
-      "end": "2027-05-19",
+      "start": "2028-05-16",
+      "end": "2028-05-19",
       "emoji": "🐑",
       "anim": "pulse",
       "effect": "confetti",
       "greeting": "Qurban bayramınız mübarək!",
       "greeting_tr": "Kurban bayramınız kutlu olsun!",
       "greeting_en": "Happy Eid al-Adha!"
+      "greeting_ru": "Поздравляю с праздником Курбан-байрам!"
     },
     {
       "id": "yeniil",
@@ -32,6 +34,7 @@
       "greeting": "Yeni il bayramınız mübarək!",
       "greeting_tr": "Yeni yıl bayramınız kutlu olsun!",
       "greeting_en": "Happy new year!"
+      "greeting_ru": "С Новым годом!"
     },
     {
       "id": "hemreyliy",
@@ -43,6 +46,7 @@
       "greeting": "Dünya Azərbaycanlılarının Həmrəyliyi Günü mübarək!",
       "greeting_tr": "Dünya Azerbaycanlılarının Dayanışma Günü kutlu olsun!",
       "greeting_en": "Happy World Azerbaijanis Solidarity Day!"
+      "greeting_ru": "Поздравляю с Днём солидарности азербайджанцев мира!"
     },
     {
       "id": "yeniil",
@@ -54,6 +58,7 @@
       "greeting": "Yeni il bayramınız mübarək!",
       "greeting_tr": "Yeni yıl bayramınız kutlu olsun!",
       "greeting_en": "Happy new year!"
+      "greeting_ru": "С Новым годом!"
     },
     {
       "id": "8mart",
@@ -65,6 +70,7 @@
       "greeting": "8 Mart Qadınlar Günü mübarək!",
       "greeting_tr": "8 Mart Kadınlar Günü kutlu olsun!",
       "greeting_en": "Happy Women's Day!"
+      "greeting_ru": "Поздравляю с Международным женским днём!"
     },
     {
       "id": "novruz",
@@ -76,11 +82,12 @@
       "greeting": "Novruz bayramınız mübarək!",
       "greeting_tr": "Nevruz bayramınız kutlu olsun!",
       "greeting_en": "Happy Nowruz!"
+      "greeting_ru": "Поздравляю с праздником Новруз!"
     },
     {
       "id": "ramazan",
-      "start": "2027-03-09",
-      "end": "2027-03-11",
+      "start": "2028-03-18",
+      "end": "2028-03-11",
       "emoji": "🌙",
       "anim": "swing",
       "effect": "sparks",
@@ -99,6 +106,7 @@
       "greeting": "Qələbə Günü mübarək!",
       "greeting_tr": "Zafer Günü kutlu olsun!",
       "greeting_en": "Happy Victory Day!"
+      "greeting_ru": "С Днём Победы — 8 Ноября!"
     },
     {
       "id": "28may",
@@ -110,6 +118,7 @@
       "greeting": "Müstəqillik Günü mübarək!",
       "greeting_tr": "Bağımsızlık Günü kutlu olsun!",
       "greeting_en": "Happy Independence Day!"
+      "greeting_ru": "С Днём Независимости Азербайджана!"
     },
     {
       "id": "15jun",
@@ -121,6 +130,7 @@
       "greeting": "Milli Qurtuluş Günü mübarək!",
       "greeting_tr": "Ulusal Kurtuluş Günü kutlu olsun!",
       "greeting_en": "Happy National Salvation Day!"
+      "greeting_ru": "С Днём национального спасения Азербайджана!"
     },
     {
       "id": "26jun",
@@ -132,6 +142,7 @@
       "greeting": "Silahlı Qüvvələr Günü mübarək!",
       "greeting_tr": "Silahlı Kuvvetler Günü kutlu olsun!",
       "greeting_en": "Happy Armed Forces Day!"
+      "greeting_ru": "С Днём Вооружённых Сил Азербайджана!"
     },
     {
      "id": "8nov",
@@ -143,6 +154,7 @@
      "greeting": "Zəfər Günü mübarək!",
      "greeting_tr": "Zafer Günü kutlu olsun!",
      "greeting_en": "Happy Victory Day!"
+      "greeting_ru": "С Днём Победы Азербайджана!"
    },
    {
      "id": "9nov",
@@ -154,6 +166,7 @@
      "greeting": "Dövlət Bayrağı Günü mübarək!",
      "greeting_tr": "Devlet Bayrağı Günü kutlu olsun!",
      "greeting_en": "Happy State Flag Day!"
+     "greeting_ru": "С Днём Государственного флага Азербайджана!"
    }
   ]
 }
