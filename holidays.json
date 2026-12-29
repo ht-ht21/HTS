@@ -2,8 +2,8 @@
   "holidays": [
     {
       "id": "ramazan",
-      "start": "2028-03-12",
-      "end": "2028-03-20",
+      "start": "2027-03-09",
+      "end": "2027-03-10",
       "emoji": "🌙",
       "anim": "swing",
       "effect": "sparks",
@@ -14,8 +14,8 @@
     },
     {
       "id": "qurban",
-      "start": "2028-05-16",
-      "end": "2028-05-19",
+      "start": "2027-05-16",
+      "end": "2027-05-17",
       "emoji": "🐑",
       "anim": "pulse",
       "effect": "confetti",
