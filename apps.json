@@ -22,19 +22,19 @@
   "apps": [
     {
       "id": "numune1",
-      "added": "2026-12-27",
+      "added": "2027-01-01",
       "popular": true,
       "name": "AZWhatsApp",
       "category": "Mesajlaşma",
       "category_tr": "Sohbet",
       "category_en": "Chat",
-      "description": "Tətbiq yeniləndi — Versiya v31.",
-      "description_tr": "Uygulama güncellendi — Sürüm v31.",
-      "description_en": "App updated — Version v31.",
+      "description": "Tətbiq yeniləndi — Versiya v32.",
+      "description_tr": "Uygulama güncellendi — Sürüm v32.",
+      "description_en": "App updated — Version v32.",
       "whatsNew": "- Sürət yaxşılaşdırıldı\n- Kiçik xətalar düzəldildi",
       "whatsNew_tr": "- Hız iyileştirildi\n- Küçük hatalar düzeltildi",
       "whatsNew_en": "- Improved speed\n- Fixed minor bugs",
-      "version": "v31.0",
+      "version": "v32.0",
       "size": "223 MB",
       "package": "com.universe.messenger",
       "versionCode": 1,
@@ -80,6 +80,32 @@
       "versionCode": 2,
       "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/ST.png",
       "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.1/3.apk"
-    }
+    },
+    {
+          "id": "numune4",
+          "added": "2027-01-01",
+          "popular": true,
+          "name": "AZYouTube",
+          "category": "Sosial",
+          "category_tr": "Sosyal",
+          "category_en": "Social",
+          "description": "Tətbiq yeniləndi — Versiya v",
+          "description_tr": "Uygulama güncellendi — Sürüm v7.69.",
+          "description_en": "App updated — Version v7.69.",
+          "version": "v7.69",
+          "size": "140 MB",
+          "package": "com.azerpro.android.youtube",
+          "versionCode": 3,
+          "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
+          "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/4.apk"
+        },
+        {
+          "name": "MicroG",
+          "description": "AZYouTube elavesi",
+          "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
+          "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/41.apk"
+        }
+      ]
+    },
   ]
 }
