@@ -82,29 +82,29 @@
       "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.1/3.apk"
     },
     {
-          "id": "numune4",
-          "added": "2027-01-01",
-          "popular": true,
-          "name": "AZYouTube",
-          "category": "Sosial",
-          "category_tr": "Sosyal",
-          "category_en": "Social",
-          "description": "Tətbiq yeniləndi — Versiya v",
-          "description_tr": "Uygulama güncellendi — Sürüm v7.69.",
-          "description_en": "App updated — Version v7.69.",
-          "version": "v7.69",
-          "size": "140 MB",
-          "package": "com.azerpro.android.youtube",
-          "versionCode": 3,
-          "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
-          "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/4.apk"
-        },
-        {
-          "name": "MicroG",
-          "description": "AZYouTube elavesi",
-          "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
-          "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/41.apk"
-        }
+      "id": "numune4",
+      "added": "2027-01-01",
+      "popular": true,
+      "name": "AZYouTube",
+      "category": "Sosial",
+      "category_tr": "Sosyal",
+      "category_en": "Social",
+      "description": "Tətbiq yeniləndi — Versiya v1",
+      "description_tr": "Uygulama güncellendi — Sürüm v1.",
+      "description_en": "App updated — Version v1.",
+      "version": "v1",
+      "size": "140 MB",
+      "package": "com.azerpro.android.youtube",
+      "versionCode": 3,
+      "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
+      "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/4.apk"
+    },
+    {
+      "name": "MicroG",
+      "description": "AZYouTube elavesi",
+      "iconUrl": "https://raw.githubusercontent.com/ht-ht21/HTS/refs/heads/main/4.png",
+      "apkUrl": "https://github.com/ht-ht21/HTtetbiqler/releases/download/v1.2/41.apk"
+    }
       ]
     },
   ]
